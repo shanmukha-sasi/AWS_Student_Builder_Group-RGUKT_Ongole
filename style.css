@@ -1461,6 +1461,25 @@ button {
   margin-bottom: 24px;
 }
 
+.cohort-update-note {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  margin-bottom: 0;
+}
+
+.event-image-placeholder {
+  display: grid;
+  min-height: 260px;
+  place-items: center;
+  border: 1px dashed var(--border-accent);
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, rgba(255, 153, 0, 0.1), var(--bg-surface));
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
 .event-agenda-box {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
