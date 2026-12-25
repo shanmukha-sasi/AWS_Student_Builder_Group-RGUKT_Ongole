@@ -1468,16 +1468,17 @@ button {
 }
 
 .event-image-placeholder {
-  display: grid;
-  min-height: 260px;
-  place-items: center;
-  border: 1px dashed var(--border-accent);
+  overflow: hidden;
   border-radius: var(--radius-md);
-  background: linear-gradient(135deg, rgba(255, 153, 0, 0.1), var(--bg-surface));
-  color: var(--text-secondary);
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  text-align: center;
+  background: var(--bg-surface);
+}
+
+.event-image-placeholder img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
 }
 
 .event-agenda-box {
